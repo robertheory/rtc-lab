@@ -1,0 +1,15 @@
+name: Melhoria
+description: Ideia, docs, cenário, UI, Docker, testes…
+title: "[melhoria]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: Cenários novos ou corrigidos → ver [docs/contribuindo.md](https://github.com/robertheory/rtc-lab/blob/main/docs/contribuindo.md).
+  - type: textarea
+    id: proposta
+    attributes:
+      label: Proposta
+      description: O que falta ou o que mudar, e por quê.
+    validations:
+      required: true

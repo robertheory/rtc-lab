@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Guia de contribuição
+    url: https://github.com/robertheory/rtc-lab/blob/main/CONTRIBUTING.md
+    about: Como contribuir com o RTC Lab.
+  - name: Motores oficiais (Receita Federal)
+    url: https://github.com/robertheory/rtc-lab/blob/main/README.md#4-motores-oficiais
+    about: Bugs de cálculo ou nos motores — use os repositórios oficiais.

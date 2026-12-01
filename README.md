@@ -1,5 +1,7 @@
 # RTC Lab
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Laboratório open source para exercitar, de forma interativa, os motores de cálculo e geração de documentos publicados pela Receita Federal para a **Reforma Tributária do Consumo (RTC)**: a calculadora do Regime Regular, a calculadora do Simples Nacional e o gerador de DANFSe.
 
 > **Aviso:** RTC Lab é um projeto independente de demonstração. Não é um sistema oficial da Receita Federal. Os cálculos são realizados pelos motores open source disponibilizados pela Receita Federal e devem ser utilizados apenas para fins de experimentação e aprendizado.
@@ -22,7 +24,8 @@ Laboratório open source para exercitar, de forma interativa, os motores de cál
 14. [Identidade visual](#14-identidade-visual)
 15. [Problemas conhecidos](#15-problemas-conhecidos)
 16. [Limitações](#16-limitações)
-17. [Licença](#17-licença)
+17. [Contribuindo](#17-contribuindo)
+18. [Licença](#18-licença)
 
 ## 1. Visão geral
 
@@ -318,6 +321,10 @@ As cores (azul `#00205B` como padrão; verde `#64A70B` somente em detalhes) e a 
 - Exceto NF-e e NFS-e do exemplo oficial, os cenários do Simples Nacional foram construídos a partir do contrato OpenAPI e validados contra o motor. Os XMLs do DANFSe provêm de arquivos de teste do Regime Regular, aceitos pelo XSD e pelo gerador.
 - O histórico é limitado a 50 execuções, em `localStorage`.
 
-## 17. Licença
+## 17. Contribuindo
+
+Veja [CONTRIBUTING.md](CONTRIBUTING.md). Cenários: [docs/contribuindo.md](docs/contribuindo.md).
+
+## 18. Licença
 
 MIT. Os motores oficiais preservam as licenças de seus respectivos repositórios.
